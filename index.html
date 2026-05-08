@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulación Cognitiva IA Redes CR 2026</title>
+    <meta name="description" content="Trayectorias de memoria y aprendizaje escolar bajo escenarios de exposición digital e inteligencia artificial: un modelo de simulación basado en agentes para estudiantes de secundaria en Costa Rica.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Trayectorias de memoria y aprendizaje escolar bajo escenarios de exposición digital e inteligencia artificial</h1>
+        <p class="author">Agustín Gómez Meléndez, MSI.</p>
+        <p class="institution">Centro de Investigación Observatorio del Desarrollo (CIOdD) – Universidad de Costa Rica (Mayo 2026)</p>
+        
+        <div style="margin-top: 2rem;">
+            <a href="assets/pdfs/articulo_simulacion_cognitiva_CR_2026.pdf" class="btn-primary" target="_blank">
+                &#128196; Leer Artículo Completo (PDF)
+            </a>
+            <a href="#reproducibilidad" class="btn-secondary" style="color: white; border-color: white; margin-left: 1rem;">
+                &#128187; Ver Código y Datos
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container">
+
+        <!-- Abstract Card -->
+        <section class="card abstract-card" id="resumen">
+            <h2 class="section-title">Resumen del Proyecto</h2>
+            <p>
+                Este artículo presenta el diseño, implementación y resultados de un <strong>modelo de simulación basado en agentes</strong> (<em>agent-based model</em>, ABM) orientado a representar trayectorias plausibles de memoria, aprendizaje, recuperación autónoma y deterioro funcional en estudiantes de educación secundaria de Costa Rica, bajo distintos escenarios de exposición digital, uso de inteligencia artificial (IA) generativa y mediación pedagógica.
+            </p>
+            <p style="margin-top: 1rem;">
+                El modelo —denominado <strong>Simulador Cognitivo V4.1</strong>— opera sobre 60 centros educativos sintéticos, 1.200 estudiantes-agente, 10 escenarios (E0–E9) y 20 iteraciones Monte Carlo por escenario, con un horizonte temporal de 40 semanas lectivas. La variable central es θ<sub>IMAE</sub>: una medida latente estandarizada de memoria-aprendizaje derivada de la Teoría de Respuesta al Ítem.
+            </p>
+        </section>
+
+        <!-- Metodología y Supuestos -->
+        <section class="card" id="metodologia" style="margin-bottom: 4rem;">
+            <h2 class="section-title">Metodología y Supuestos</h2>
+            <div class="grid-2">
+                <div>
+                    <h3>Diseño del Modelo</h3>
+                    <p>El <strong>Simulador Cognitivo V4.1</strong> cuenta con una estructura multinivel y dinámica temporal discreta. Cada estudiante-agente evoluciona en ciclos semanales a lo largo de 40 semanas lectivas. El vector de estado individual integra variables críticas como:</p>
+                    <ul style="margin-top: 1rem; margin-left: 1.5rem; color: var(--text-light); line-height: 1.8;">
+                        <li>Exposición digital (IEDCR) y multitarea.</li>
+                        <li>Sueño funcional y uso nocturno de dispositivos.</li>
+                        <li>Atención efectiva, codificación y consolidación de memoria.</li>
+                        <li>Dependencia funcional y metacognición.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Supuestos y Blindaje Científico</h3>
+                    <p>El modelo genera <em>distribuciones plausibles de trayectorias</em> bajo parámetros controlados. No realiza predicciones causales deterministas sobre estudiantes individuales, sino que opera como un laboratorio de política educativa.</p>
+                    <p style="margin-top: 1rem;">El supuesto conductual clave es la distinción del <strong>tipo de uso de la IA</strong>:</p>
+                    <ul style="margin-top: 0.5rem; margin-left: 1.5rem; color: var(--text-light); line-height: 1.8;">
+                        <li><strong>IA Tutora:</strong> Activa procesos cognitivos, fomentando la verificación y la autonomía.</li>
+                        <li><strong>IA Sustitutiva:</strong> Reemplaza el esfuerzo cognitivo y la recuperación, acelerando la dependencia funcional.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Escenarios de Simulación -->
+        <section id="escenarios" style="margin-bottom: 4rem;">
+            <h2 class="section-title">Escenarios de Simulación</h2>
+            <p style="margin-bottom: 2rem; color: var(--text-light);">Se definieron 10 escenarios que representan combinaciones de condiciones digitales, pedagógicas y contextuales para observar el comportamiento cognitivo:</p>
+            <div class="grid-3">
+                <div class="card" style="padding: 1.5rem; border-top: 4px solid var(--text-light);">
+                    <h4 style="color: var(--text-color);">Condiciones Base y Riesgo</h4>
+                    <ul style="margin-left: 1.2rem; font-size: 0.95rem; color: var(--text-light); line-height: 1.6;">
+                        <li><strong>E0:</strong> Base observada (Parámetros iniciales)</li>
+                        <li><strong>E1:</strong> Alta exposición digital</li>
+                        <li><strong>E2:</strong> Uso nocturno alto (Afectación de sueño)</li>
+                        <li><strong>E6:</strong> Brecha territorial</li>
+                        <li><strong>E9:</strong> Choque negativo severo</li>
+                    </ul>
+                </div>
+                <div class="card" style="padding: 1.5rem; border-top: 4px solid #d9534f;">
+                    <h4 style="color: #d9534f;">La Trampa Sustitutiva</h4>
+                    <ul style="margin-left: 1.2rem; font-size: 0.95rem; color: var(--text-light); line-height: 1.6;">
+                        <li><strong>E3: IA sustitutiva</strong><br>Caracterizado por el uso de la IA para resolver tareas completamente sin revisión, copia directa y evasión del esfuerzo cognitivo elaborativo. Genera alta dependencia funcional.</li>
+                    </ul>
+                </div>
+                <div class="card" style="padding: 1.5rem; border-top: 4px solid #5cb85c;">
+                    <h4 style="color: #5cb85c;">Intervenciones Protectoras</h4>
+                    <ul style="margin-left: 1.2rem; font-size: 0.95rem; color: var(--text-light); line-height: 1.6;">
+                        <li><strong>E4:</strong> IA tutor con metacognición</li>
+                        <li><strong>E5:</strong> Mediación docente alta</li>
+                        <li><strong>E7:</strong> Evaluación híbrida</li>
+                        <li><strong>E8:</strong> Intervención integral (IA, sueño, nivelación)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Documentos Metodológicos -->
+        <section id="documentos">
+            <h2 class="section-title">Informes y Metodología</h2>
+            <div class="grid-3">
+                
+                <div class="card file-item">
+                    <div class="file-icon">&#128213;</div>
+                    <div class="file-details">
+                        <h4>Documento Metodológico Unificado</h4>
+                        <p>Simulación Cognitiva IA Redes CR 2026</p>
+                    </div>
+                    <div class="file-action">
+                        <a href="assets/pdfs/1. Documento_Metodologico_Unificado_Simulacion_Cognitiva_IA_Redes_CR_2026.pdf" target="_blank" class="btn-secondary">Abrir</a>
+                    </div>
+                </div>
+
+                <div class="card file-item">
+                    <div class="file-icon">&#128202;</div>
+                    <div class="file-details">
+                        <h4>Informe de Resultados Estadísticos 1</h4>
+                        <p>Análisis inicial del modelo base</p>
+                    </div>
+                    <div class="file-action">
+                        <a href="assets/pdfs/Informe de Resultados Estadísticos 1.pdf" target="_blank" class="btn-secondary">Abrir</a>
+                    </div>
+                </div>
+
+                <div class="card file-item">
+                    <div class="file-icon">&#128200;</div>
+                    <div class="file-details">
+                        <h4>Informe de Resultados Estadísticos 2</h4>
+                        <p>Impacto de IA tutora vs sustitutiva</p>
+                    </div>
+                    <div class="file-action">
+                        <a href="assets/pdfs/Informe de Resultados Estadísticos 2.pdf" target="_blank" class="btn-secondary">Abrir</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Resultados Visuales -->
+        <section id="resultados">
+            <h2 class="section-title">Hallazgos y Resultados de Simulación</h2>
+            
+            <div class="card" style="margin-bottom: 2.5rem; border-left: 5px solid var(--primary-color);">
+                <h3 style="color: var(--primary-dark);">La Paradoja del Desempeño Aparente</h3>
+                <p>El hallazgo estadísticamente más provocador ocurre en el escenario de <strong>IA sustitutiva (E3)</strong>: a la semana 40, este grupo registra un desempeño aparente alto (0.606), prácticamente idéntico al de los estudiantes que usan <strong>IA tutora (E4)</strong>. Sin embargo, dado que no hay esfuerzo de codificación, el aprendizaje real consolidado se desploma (θ = -0.784), provocando un <strong>deterioro funcional moderado en el 44.5%</strong> de los estudiantes-agente.</p>
+                <p style="margin-top: 1rem;">En contraste, los escenarios que integran IA tutora con mediación docente (E4, E7, E8) eliminan por completo el deterioro funcional y logran elevar las trayectorias cognitivas hasta 2.62 desviaciones estándar sobre la línea base. <strong>Esto evidencia que el riesgo no recae en la tecnología en sí, sino en el tipo de uso pedagógico.</strong></p>
+            </div>
+            
+            <div class="gallery">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item" onclick="openLightbox('assets/images/graficos/01_trayectoria_theta.png')">
+                    <img src="assets/images/graficos/01_trayectoria_theta.png" alt="Trayectoria Theta">
+                    <div class="gallery-caption">Evolución de θ<sub>IMAE</sub> en el Tiempo</div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item" onclick="openLightbox('assets/images/graficos/05_heatmap_final.png')">
+                    <img src="assets/images/graficos/05_heatmap_final.png" alt="Heatmap Final">
+                    <div class="gallery-caption">Mapa de Calor: Deterioro y Exposición</div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item" onclick="openLightbox('assets/images/graficos/06_deterioro.png')">
+                    <img src="assets/images/graficos/06_deterioro.png" alt="Deterioro">
+                    <div class="gallery-caption">Tasas de Deterioro Funcional Moderado</div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item" onclick="openLightbox('assets/images/graficos/04_cohens_d.png')">
+                    <img src="assets/images/graficos/04_cohens_d.png" alt="Cohen's D">
+                    <div class="gallery-caption">Tamaño del Efecto (d de Cohen)</div>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item" onclick="openLightbox('assets/images/graficos/02_densidad.png')">
+                    <img src="assets/images/graficos/02_densidad.png" alt="Densidad">
+                    <div class="gallery-caption">Distribución de Densidad Final</div>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item" onclick="openLightbox('assets/images/graficos/06_trayectorias_mc.png')">
+                    <img src="assets/images/graficos/06_trayectorias_mc.png" alt="Trayectorias MC">
+                    <div class="gallery-caption">Iteraciones Monte Carlo (N=20)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reproducibilidad -->
+        <section id="reproducibilidad" class="card">
+            <h2 class="section-title">Reproducibilidad y Código</h2>
+            
+            <div class="grid-2">
+                <div>
+                    <h3>Archivos Fuente</h3>
+                    <ul class="file-list">
+                        <li class="file-item">
+                            <div class="file-icon">&#128013;</div>
+                            <div class="file-details">
+                                <h4>Jupyter Notebook</h4>
+                                <p>SIMULADOR COGNITIVO V2.0.ipynb</p>
+                            </div>
+                            <div class="file-action">
+                                <a href="assets/code/SIMULADOR COGNITIVO V2.0.ipynb" download class="btn-secondary">Descargar</a>
+                            </div>
+                        </li>
+                        <li class="file-item">
+                            <div class="file-icon">&#9997;</div>
+                            <div class="file-details">
+                                <h4>Código Fuente LaTeX</h4>
+                                <p>articulo_simulacion_cognitiva_CR_2026.tex</p>
+                            </div>
+                            <div class="file-action">
+                                <a href="assets/code/articulo_simulacion_cognitiva_CR_2026.tex" download class="btn-secondary">Descargar</a>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <h3 style="margin-top: 2rem;">Bases de Datos (CSV/JSON)</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 1rem;">Datasets de entrada y salida del simulador.</p>
+                    <a href="assets/data/tablas/estudiantes_base.csv" target="_blank" class="btn-secondary" style="font-size: 0.8rem; margin: 0.2rem;">estudiantes_base.csv</a>
+                    <a href="assets/data/tablas/resultados_completos.csv" target="_blank" class="btn-secondary" style="font-size: 0.8rem; margin: 0.2rem;">resultados_completos.csv</a>
+                    <a href="assets/data/tablas/parametros_escenarios.json" target="_blank" class="btn-secondary" style="font-size: 0.8rem; margin: 0.2rem;">parametros_escenarios.json</a>
+                </div>
+
+                <div>
+                    <h3>Instrucciones de Ejecución</h3>
+                    <p>Para reproducir los datos simulados y los gráficos, ejecuta el código en un entorno Python 3.9+.</p>
+                    
+                    <pre><code># 1. Clonar el repositorio
+git clone &lt;tu_repositorio_github&gt;
+cd simulacion-cognitiva-cr-2026
+
+# 2. Instalar dependencias requeridas
+pip install numpy pandas matplotlib seaborn tqdm scipy jupyter
+
+# 3. Iniciar el entorno interactivo
+jupyter notebook "assets/code/SIMULADOR COGNITIVO V2.0.ipynb"
+</code></pre>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">
+                        El notebook generará automáticamente las tablas en formato CSV en el directorio temporal o especificado dentro del código, y recreará las visualizaciones probabilísticas (Monte Carlo).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Lightbox Element -->
+    <div id="lightbox" onclick="closeLightbox()">
+        <span id="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Vista ampliada">
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Agustín Gómez Meléndez | Centro de Investigación Observatorio del Desarrollo (CIOdD) - UCR.</p>
+        <p style="font-size: 0.8rem; margin-top: 0.5rem;">Material desarrollado bajo propósitos de investigación académica en Costa Rica.</p>
+    </footer>
+
+    <!-- JavaScript para Lightbox -->
+    <script>
+        function openLightbox(imageSrc) {
+            document.getElementById('lightbox-img').src = imageSrc;
+            document.getElementById('lightbox').style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+
+        // Cerrar con Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>

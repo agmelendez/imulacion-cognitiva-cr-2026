@@ -1,0 +1,112 @@
+{
+  "E0_Base_observada": {
+    "iedcr_shift": 0.0,
+    "uso_nocturno_shift": 0.0,
+    "sueno_shift": 0.0,
+    "ia_tutor_shift": 0.0,
+    "ia_sust_shift": 0.0,
+    "mediacion_shift": 0.0,
+    "metacog_shift": 0.0,
+    "nivelacion_shift": 0.0,
+    "descripcion": "Base sintética sin intervención adicional."
+  },
+  "E1_Alta_exposicion_digital": {
+    "iedcr_shift": 0.18,
+    "uso_nocturno_shift": 0.1,
+    "sueno_shift": -0.04,
+    "ia_tutor_shift": 0.02,
+    "ia_sust_shift": 0.05,
+    "mediacion_shift": -0.04,
+    "metacog_shift": -0.02,
+    "nivelacion_shift": 0.0,
+    "descripcion": "Mayor exposición digital y multitarea."
+  },
+  "E2_Uso_nocturno_alto": {
+    "iedcr_shift": 0.12,
+    "uso_nocturno_shift": 0.25,
+    "sueno_shift": -0.18,
+    "ia_tutor_shift": 0.0,
+    "ia_sust_shift": 0.02,
+    "mediacion_shift": -0.02,
+    "metacog_shift": -0.04,
+    "nivelacion_shift": 0.0,
+    "descripcion": "Ruta sueño-consolidación por uso nocturno."
+  },
+  "E3_IA_sustitutiva": {
+    "iedcr_shift": 0.03,
+    "uso_nocturno_shift": 0.03,
+    "sueno_shift": -0.02,
+    "ia_tutor_shift": 0.1,
+    "ia_sust_shift": 0.35,
+    "mediacion_shift": -0.08,
+    "metacog_shift": -0.1,
+    "nivelacion_shift": 0.0,
+    "descripcion": "Uso sustitutivo, copia y baja verificación."
+  },
+  "E4_IA_tutor_metacognicion": {
+    "iedcr_shift": -0.02,
+    "uso_nocturno_shift": -0.03,
+    "sueno_shift": 0.05,
+    "ia_tutor_shift": 0.35,
+    "ia_sust_shift": -0.08,
+    "mediacion_shift": 0.1,
+    "metacog_shift": 0.25,
+    "nivelacion_shift": 0.1,
+    "descripcion": "IA como tutor, verificación y práctica autónoma."
+  },
+  "E5_Mediacion_docente_alta": {
+    "iedcr_shift": -0.03,
+    "uso_nocturno_shift": -0.04,
+    "sueno_shift": 0.04,
+    "ia_tutor_shift": 0.1,
+    "ia_sust_shift": -0.05,
+    "mediacion_shift": 0.3,
+    "metacog_shift": 0.15,
+    "nivelacion_shift": 0.15,
+    "descripcion": "Mayor claridad docente y retroalimentación."
+  },
+  "E6_Brecha_territorial": {
+    "iedcr_shift": -0.05,
+    "uso_nocturno_shift": 0.05,
+    "sueno_shift": -0.05,
+    "ia_tutor_shift": -0.1,
+    "ia_sust_shift": 0.02,
+    "mediacion_shift": -0.15,
+    "metacog_shift": -0.08,
+    "nivelacion_shift": -0.05,
+    "descripcion": "Menor infraestructura, apoyo y mayor rezago."
+  },
+  "E7_Evaluacion_hibrida": {
+    "iedcr_shift": -0.03,
+    "uso_nocturno_shift": -0.05,
+    "sueno_shift": 0.05,
+    "ia_tutor_shift": 0.22,
+    "ia_sust_shift": -0.1,
+    "mediacion_shift": 0.18,
+    "metacog_shift": 0.25,
+    "nivelacion_shift": 0.15,
+    "descripcion": "Tareas con IA declarada y pruebas sin IA."
+  },
+  "E8_Intervencion_integral": {
+    "iedcr_shift": -0.15,
+    "uso_nocturno_shift": -0.2,
+    "sueno_shift": 0.18,
+    "ia_tutor_shift": 0.35,
+    "ia_sust_shift": -0.15,
+    "mediacion_shift": 0.35,
+    "metacog_shift": 0.35,
+    "nivelacion_shift": 0.3,
+    "descripcion": "IA tutor, alfabetización, sueño, mediación y nivelación."
+  },
+  "E9_Choque_negativo": {
+    "iedcr_shift": 0.25,
+    "uso_nocturno_shift": 0.25,
+    "sueno_shift": -0.2,
+    "ia_tutor_shift": -0.05,
+    "ia_sust_shift": 0.35,
+    "mediacion_shift": -0.2,
+    "metacog_shift": -0.18,
+    "nivelacion_shift": -0.1,
+    "descripcion": "Alta exposición, bajo sueño, baja mediación y alto rezago."
+  }
+}

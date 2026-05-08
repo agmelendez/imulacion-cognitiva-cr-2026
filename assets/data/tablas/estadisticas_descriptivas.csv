@@ -1,0 +1,4 @@
+Escenario,θ_media,θ_IC95_lower,θ_IC95_upper,rec_aut,brecha,n
+E0_Base,3.4943,3.4890,3.4997,0.6016,-0.0018,10
+E4_IA_tutor_metacognicion,3.8921,3.8869,3.8973,0.6535,0.0511,10
+E8_Intervencion_integral,4.0445,4.0396,4.0495,0.6731,0.0311,10

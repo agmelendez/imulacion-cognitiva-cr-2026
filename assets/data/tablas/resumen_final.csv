@@ -1,0 +1,6 @@
+,theta_mean,theta_mean,theta_mean,theta_mean,brecha_mean,rec_aut_mean,deterioro_moderado
+,mean,std,min,max,mean,mean,mean
+escenario,,,,,,,
+E0_Base,3.4943,0.0075,3.4839,3.5057,-0.0018,0.6016,0.0
+E4_IA_tutor_metacognicion,3.8921,0.0072,3.8811,3.9053,0.0511,0.6535,0.0
+E8_Intervencion_integral,4.0445,0.0069,4.0339,4.0558,0.0311,0.6731,0.0
